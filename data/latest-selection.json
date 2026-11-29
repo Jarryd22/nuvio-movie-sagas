@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-11-29T07:26:45.391500Z",
-  "rotation_date": "2026-11-29",
+  "generated_at": "2026-11-29T20:30:20.906811Z",
+  "rotation_date": "2026-11-30",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 10,
-      "collection_name": "Star Wars",
-      "movie_count": 9
+      "collection_id": 119,
+      "collection_name": "The Lord of the Rings",
+      "movie_count": 3
     },
     {
       "catalog_id": "space",
       "label": "Space Saga",
-      "collection_id": 87096,
-      "collection_name": "Avatar",
-      "movie_count": 3
+      "collection_id": 115570,
+      "collection_name": "Star Trek — Next Generation",
+      "movie_count": 4
     },
     {
       "catalog_id": "dark-scifi",
       "label": "Dark Sci-Fi",
-      "collection_id": 528,
-      "collection_name": "Terminator",
-      "movie_count": 6
+      "collection_id": 2344,
+      "collection_name": "The Matrix",
+      "movie_count": 4
     },
     {
       "catalog_id": "fantasy",
@@ -33,30 +33,30 @@
     {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 173710,
-      "collection_name": "Planet of the Apes — Modern",
-      "movie_count": 4
+      "collection_id": 8650,
+      "collection_name": "Transformers",
+      "movie_count": 5
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 1701563,
-      "collection_name": "The Hunger Games Prequel Collection",
-      "movie_count": 2
-    },
-    {
-      "catalog_id": "horror",
-      "label": "Horror Franchise",
       "collection_id": 1507701,
       "collection_name": "Apocalypse Z Collection",
       "movie_count": 2
     },
     {
+      "catalog_id": "horror",
+      "label": "Horror Franchise",
+      "collection_id": 228446,
+      "collection_name": "Insidious Collection",
+      "movie_count": 6
+    },
+    {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 328,
-      "collection_name": "Jurassic Park & World",
-      "movie_count": 7
+      "collection_id": 8945,
+      "collection_name": "Mad Max",
+      "movie_count": 5
     },
     {
       "catalog_id": "collection-2344",
