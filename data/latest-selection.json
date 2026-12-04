@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-03T07:18:36.577667Z",
-  "rotation_date": "2026-12-03",
+  "generated_at": "2026-12-04T07:55:39.408751Z",
+  "rotation_date": "2026-12-04",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 2344,
-      "collection_name": "The Matrix",
-      "movie_count": 4
-    },
-    {
-      "catalog_id": "space",
-      "label": "Space Saga",
-      "collection_id": 10,
-      "collection_name": "Star Wars",
-      "movie_count": 9
-    },
-    {
-      "catalog_id": "dark-scifi",
-      "label": "Dark Sci-Fi",
       "collection_id": 8091,
       "collection_name": "Alien",
       "movie_count": 4
     },
     {
+      "catalog_id": "space",
+      "label": "Space Saga",
+      "collection_id": 151,
+      "collection_name": "Star Trek — Original Films",
+      "movie_count": 6
+    },
+    {
+      "catalog_id": "dark-scifi",
+      "label": "Dark Sci-Fi",
+      "collection_id": 422837,
+      "collection_name": "Blade Runner",
+      "movie_count": 2
+    },
+    {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 119,
-      "collection_name": "The Lord of the Rings",
-      "movie_count": 3
+      "collection_id": 295,
+      "collection_name": "Pirates of the Caribbean",
+      "movie_count": 5
     },
     {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 63043,
-      "collection_name": "Tron",
+      "collection_id": 86055,
+      "collection_name": "Men in Black",
       "movie_count": 3
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 84,
-      "collection_name": "Indiana Jones",
-      "movie_count": 5
+      "collection_id": 119,
+      "collection_name": "The Lord of the Rings",
+      "movie_count": 3
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 1474814,
-      "collection_name": "Godzilla Minus Collection",
+      "collection_id": 1507701,
+      "collection_name": "Apocalypse Z Collection",
       "movie_count": 2
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 86055,
-      "collection_name": "Men in Black",
+      "collection_id": 87096,
+      "collection_name": "Avatar",
       "movie_count": 3
     },
     {
