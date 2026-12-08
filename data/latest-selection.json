@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-08T01:59:08.967982Z",
-  "rotation_date": "2026-12-08",
+  "generated_at": "2026-12-08T18:24:38.130581Z",
+  "rotation_date": "2026-12-09",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 528,
-      "collection_name": "Terminator",
-      "movie_count": 6
-    },
-    {
-      "catalog_id": "space",
-      "label": "Space Saga",
-      "collection_id": 726871,
-      "collection_name": "Dune",
-      "movie_count": 2
-    },
-    {
-      "catalog_id": "dark-scifi",
-      "label": "Dark Sci-Fi",
-      "collection_id": 2794,
-      "collection_name": "Riddick / Pitch Black",
-      "movie_count": 3
-    },
-    {
-      "catalog_id": "fantasy",
-      "label": "Fantasy Quest",
       "collection_id": 1733,
       "collection_name": "The Mummy",
       "movie_count": 3
     },
     {
+      "catalog_id": "space",
+      "label": "Space Saga",
+      "collection_id": 10,
+      "collection_name": "Star Wars",
+      "movie_count": 9
+    },
+    {
+      "catalog_id": "dark-scifi",
+      "label": "Dark Sci-Fi",
+      "collection_id": 5547,
+      "collection_name": "RoboCop",
+      "movie_count": 3
+    },
+    {
+      "catalog_id": "fantasy",
+      "label": "Fantasy Quest",
+      "collection_id": 2326,
+      "collection_name": "Underworld",
+      "movie_count": 5
+    },
+    {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 121938,
-      "collection_name": "The Hobbit",
-      "movie_count": 3
+      "collection_id": 131635,
+      "collection_name": "The Hunger Games",
+      "movie_count": 4
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 328,
-      "collection_name": "Jurassic Park & World",
-      "movie_count": 7
+      "collection_id": 399,
+      "collection_name": "Predator",
+      "movie_count": 6
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 17255,
-      "collection_name": "Resident Evil",
+      "collection_id": 228446,
+      "collection_name": "Insidious Collection",
       "movie_count": 6
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 131635,
-      "collection_name": "The Hunger Games",
+      "collection_id": 173710,
+      "collection_name": "Planet of the Apes — Modern",
       "movie_count": 4
     },
     {
