@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-10T03:00:06.213616Z",
-  "rotation_date": "2026-12-10",
+  "generated_at": "2026-12-10T22:41:40.279383Z",
+  "rotation_date": "2026-12-11",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 2344,
-      "collection_name": "The Matrix",
-      "movie_count": 4
-    },
-    {
-      "catalog_id": "space",
-      "label": "Space Saga",
-      "collection_id": 151,
-      "collection_name": "Star Trek — Original Films",
-      "movie_count": 6
-    },
-    {
-      "catalog_id": "dark-scifi",
-      "label": "Dark Sci-Fi",
       "collection_id": 8091,
       "collection_name": "Alien",
       "movie_count": 4
     },
     {
+      "catalog_id": "space",
+      "label": "Space Saga",
+      "collection_id": 87096,
+      "collection_name": "Avatar",
+      "movie_count": 3
+    },
+    {
+      "catalog_id": "dark-scifi",
+      "label": "Dark Sci-Fi",
+      "collection_id": 422837,
+      "collection_name": "Blade Runner",
+      "movie_count": 2
+    },
+    {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 2980,
-      "collection_name": "Ghostbusters",
-      "movie_count": 4
+      "collection_id": 121938,
+      "collection_name": "The Hobbit",
+      "movie_count": 3
     },
     {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 173710,
-      "collection_name": "Planet of the Apes — Modern",
-      "movie_count": 4
+      "collection_id": 283579,
+      "collection_name": "Divergent",
+      "movie_count": 3
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 528,
-      "collection_name": "Terminator",
-      "movie_count": 6
+      "collection_id": 735,
+      "collection_name": "Blade",
+      "movie_count": 3
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 519564,
-      "collection_name": "Las Leyendas Collection",
-      "movie_count": 8
+      "collection_id": 986072,
+      "collection_name": "Becky Collection",
+      "movie_count": 3
     },
     {
       "catalog_id": "rediscover",
