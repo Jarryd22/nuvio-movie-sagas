@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-09T11:20:40.051218Z",
-  "rotation_date": "2026-12-09",
+  "generated_at": "2026-12-10T03:00:06.213616Z",
+  "rotation_date": "2026-12-10",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 1733,
-      "collection_name": "The Mummy",
-      "movie_count": 3
+      "collection_id": 2344,
+      "collection_name": "The Matrix",
+      "movie_count": 4
     },
     {
       "catalog_id": "space",
       "label": "Space Saga",
-      "collection_id": 10,
-      "collection_name": "Star Wars",
-      "movie_count": 9
+      "collection_id": 151,
+      "collection_name": "Star Trek — Original Films",
+      "movie_count": 6
     },
     {
       "catalog_id": "dark-scifi",
       "label": "Dark Sci-Fi",
-      "collection_id": 5547,
-      "collection_name": "RoboCop",
-      "movie_count": 3
+      "collection_id": 8091,
+      "collection_name": "Alien",
+      "movie_count": 4
     },
     {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 2326,
-      "collection_name": "Underworld",
-      "movie_count": 5
+      "collection_id": 2980,
+      "collection_name": "Ghostbusters",
+      "movie_count": 4
     },
     {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 131635,
-      "collection_name": "The Hunger Games",
+      "collection_id": 173710,
+      "collection_name": "Planet of the Apes — Modern",
       "movie_count": 4
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 399,
-      "collection_name": "Predator",
+      "collection_id": 528,
+      "collection_name": "Terminator",
       "movie_count": 6
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 228446,
-      "collection_name": "Insidious Collection",
-      "movie_count": 6
+      "collection_id": 519564,
+      "collection_name": "Las Leyendas Collection",
+      "movie_count": 8
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 173710,
-      "collection_name": "Planet of the Apes — Modern",
-      "movie_count": 4
+      "collection_id": 228446,
+      "collection_name": "Insidious Collection",
+      "movie_count": 6
     },
     {
       "catalog_id": "collection-2344",
