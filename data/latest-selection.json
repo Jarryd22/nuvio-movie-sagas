@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-14T14:03:44.173129Z",
-  "rotation_date": "2026-12-14",
+  "generated_at": "2026-12-15T13:55:59.254930Z",
+  "rotation_date": "2026-12-15",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 119,
-      "collection_name": "The Lord of the Rings",
-      "movie_count": 3
+      "collection_id": 528,
+      "collection_name": "Terminator",
+      "movie_count": 6
     },
     {
       "catalog_id": "space",
       "label": "Space Saga",
-      "collection_id": 726871,
-      "collection_name": "Dune",
-      "movie_count": 2
+      "collection_id": 10,
+      "collection_name": "Star Wars",
+      "movie_count": 9
     },
     {
       "catalog_id": "dark-scifi",
       "label": "Dark Sci-Fi",
-      "collection_id": 2344,
-      "collection_name": "The Matrix",
-      "movie_count": 4
+      "collection_id": 2794,
+      "collection_name": "Riddick / Pitch Black",
+      "movie_count": 3
     },
     {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 435259,
-      "collection_name": "Fantastic Beasts",
-      "movie_count": 3
-    },
-    {
-      "catalog_id": "adventure",
-      "label": "Adventure Classic",
       "collection_id": 519564,
       "collection_name": "Las Leyendas Collection",
       "movie_count": 8
     },
     {
+      "catalog_id": "adventure",
+      "label": "Adventure Classic",
+      "collection_id": 726871,
+      "collection_name": "Dune",
+      "movie_count": 3
+    },
+    {
       "catalog_id": "action",
       "label": "Action Saga",
+      "collection_id": 2344,
+      "collection_name": "The Matrix",
+      "movie_count": 4
+    },
+    {
+      "catalog_id": "horror",
+      "label": "Horror Franchise",
       "collection_id": 2326,
       "collection_name": "Underworld",
       "movie_count": 5
     },
     {
-      "catalog_id": "horror",
-      "label": "Horror Franchise",
-      "collection_id": 735,
-      "collection_name": "Blade",
-      "movie_count": 3
-    },
-    {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 363369,
-      "collection_name": "Pacific Rim",
+      "collection_id": 422837,
+      "collection_name": "Blade Runner",
       "movie_count": 2
     },
     {
@@ -154,7 +154,7 @@
       "label": "Dune",
       "collection_id": 726871,
       "collection_name": "Dune",
-      "movie_count": 2
+      "movie_count": 3
     },
     {
       "catalog_id": "collection-2794",
