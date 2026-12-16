@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-15T13:55:59.254930Z",
-  "rotation_date": "2026-12-15",
+  "generated_at": "2026-12-16T08:33:34.697182Z",
+  "rotation_date": "2026-12-16",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 528,
-      "collection_name": "Terminator",
-      "movie_count": 6
+      "collection_id": 1733,
+      "collection_name": "The Mummy",
+      "movie_count": 3
     },
     {
       "catalog_id": "space",
       "label": "Space Saga",
-      "collection_id": 10,
-      "collection_name": "Star Wars",
-      "movie_count": 9
+      "collection_id": 151,
+      "collection_name": "Star Trek — Original Films",
+      "movie_count": 6
     },
     {
       "catalog_id": "dark-scifi",
       "label": "Dark Sci-Fi",
-      "collection_id": 2794,
-      "collection_name": "Riddick / Pitch Black",
+      "collection_id": 5547,
+      "collection_name": "RoboCop",
       "movie_count": 3
     },
     {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 519564,
-      "collection_name": "Las Leyendas Collection",
-      "movie_count": 8
+      "collection_id": 119,
+      "collection_name": "The Lord of the Rings",
+      "movie_count": 3
     },
     {
       "catalog_id": "adventure",
@@ -40,23 +40,23 @@
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 2344,
-      "collection_name": "The Matrix",
-      "movie_count": 4
+      "collection_id": 2794,
+      "collection_name": "Riddick / Pitch Black",
+      "movie_count": 3
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 2326,
-      "collection_name": "Underworld",
-      "movie_count": 5
+      "collection_id": 8091,
+      "collection_name": "Alien",
+      "movie_count": 4
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 422837,
-      "collection_name": "Blade Runner",
-      "movie_count": 2
+      "collection_id": 435259,
+      "collection_name": "Fantastic Beasts",
+      "movie_count": 3
     },
     {
       "catalog_id": "collection-2344",
