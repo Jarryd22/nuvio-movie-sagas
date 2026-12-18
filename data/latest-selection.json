@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-18T12:44:26.383722Z",
-  "rotation_date": "2026-12-18",
+  "generated_at": "2026-12-18T21:58:32.880072Z",
+  "rotation_date": "2026-12-19",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 119,
-      "collection_name": "The Lord of the Rings",
-      "movie_count": 3
-    },
-    {
-      "catalog_id": "space",
-      "label": "Space Saga",
-      "collection_id": 115570,
-      "collection_name": "Star Trek — Next Generation",
-      "movie_count": 4
-    },
-    {
-      "catalog_id": "dark-scifi",
-      "label": "Dark Sci-Fi",
       "collection_id": 422837,
       "collection_name": "Blade Runner",
       "movie_count": 2
     },
     {
+      "catalog_id": "space",
+      "label": "Space Saga",
+      "collection_id": 115575,
+      "collection_name": "Star Trek — Modern",
+      "movie_count": 3
+    },
+    {
+      "catalog_id": "dark-scifi",
+      "label": "Dark Sci-Fi",
+      "collection_id": 399,
+      "collection_name": "Predator",
+      "movie_count": 6
+    },
+    {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 420,
-      "collection_name": "The Chronicles of Narnia",
+      "collection_id": 735,
+      "collection_name": "Blade",
       "movie_count": 3
     },
     {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 10,
-      "collection_name": "Star Wars",
-      "movie_count": 9
+      "collection_id": 84,
+      "collection_name": "Indiana Jones",
+      "movie_count": 5
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 8091,
-      "collection_name": "Alien",
-      "movie_count": 4
+      "collection_id": 8650,
+      "collection_name": "Transformers",
+      "movie_count": 5
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 228446,
-      "collection_name": "Insidious Collection",
-      "movie_count": 6
+      "collection_id": 519564,
+      "collection_name": "Las Leyendas Collection",
+      "movie_count": 8
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 726871,
-      "collection_name": "Dune",
+      "collection_id": 986072,
+      "collection_name": "Becky Collection",
       "movie_count": 3
     },
     {
