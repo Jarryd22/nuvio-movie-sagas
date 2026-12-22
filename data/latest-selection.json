@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-21T15:19:03.179368Z",
-  "rotation_date": "2026-12-21",
+  "generated_at": "2026-12-22T00:34:44.868756Z",
+  "rotation_date": "2026-12-22",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 119,
-      "collection_name": "The Lord of the Rings",
-      "movie_count": 3
+      "collection_id": 528,
+      "collection_name": "Terminator",
+      "movie_count": 6
     },
     {
       "catalog_id": "space",
       "label": "Space Saga",
-      "collection_id": 10,
-      "collection_name": "Star Wars",
-      "movie_count": 9
-    },
-    {
-      "catalog_id": "dark-scifi",
-      "label": "Dark Sci-Fi",
-      "collection_id": 2344,
-      "collection_name": "The Matrix",
-      "movie_count": 4
-    },
-    {
-      "catalog_id": "fantasy",
-      "label": "Fantasy Quest",
-      "collection_id": 1733,
-      "collection_name": "The Mummy",
-      "movie_count": 3
-    },
-    {
-      "catalog_id": "adventure",
-      "label": "Adventure Classic",
       "collection_id": 151,
       "collection_name": "Star Trek — Original Films",
       "movie_count": 6
     },
     {
+      "catalog_id": "dark-scifi",
+      "label": "Dark Sci-Fi",
+      "collection_id": 2794,
+      "collection_name": "Riddick / Pitch Black",
+      "movie_count": 3
+    },
+    {
+      "catalog_id": "fantasy",
+      "label": "Fantasy Quest",
+      "collection_id": 2326,
+      "collection_name": "Underworld",
+      "movie_count": 5
+    },
+    {
+      "catalog_id": "adventure",
+      "label": "Adventure Classic",
+      "collection_id": 264,
+      "collection_name": "Back to the Future",
+      "movie_count": 3
+    },
+    {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 17255,
-      "collection_name": "Resident Evil",
-      "movie_count": 6
+      "collection_id": 63043,
+      "collection_name": "Tron",
+      "movie_count": 3
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 1474814,
-      "collection_name": "Godzilla Minus Collection",
+      "collection_id": 1507701,
+      "collection_name": "Apocalypse Z Collection",
       "movie_count": 2
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 1507701,
-      "collection_name": "Apocalypse Z Collection",
+      "collection_id": 1701563,
+      "collection_name": "The Hunger Games Prequel Collection",
       "movie_count": 2
     },
     {
