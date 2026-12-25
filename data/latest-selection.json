@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-25T13:45:37.955655Z",
-  "rotation_date": "2026-12-25",
+  "generated_at": "2026-12-25T22:54:32.155042Z",
+  "rotation_date": "2026-12-26",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 10,
-      "collection_name": "Star Wars",
-      "movie_count": 9
-    },
-    {
-      "catalog_id": "space",
-      "label": "Space Saga",
-      "collection_id": 115575,
-      "collection_name": "Star Trek — Modern",
-      "movie_count": 3
-    },
-    {
-      "catalog_id": "dark-scifi",
-      "label": "Dark Sci-Fi",
       "collection_id": 422837,
       "collection_name": "Blade Runner",
       "movie_count": 2
     },
     {
+      "catalog_id": "space",
+      "label": "Space Saga",
+      "collection_id": 726871,
+      "collection_name": "Dune",
+      "movie_count": 3
+    },
+    {
+      "catalog_id": "dark-scifi",
+      "label": "Dark Sci-Fi",
+      "collection_id": 399,
+      "collection_name": "Predator",
+      "movie_count": 6
+    },
+    {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 363369,
-      "collection_name": "Pacific Rim",
-      "movie_count": 2
+      "collection_id": 435259,
+      "collection_name": "Fantastic Beasts",
+      "movie_count": 3
     },
     {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 1709,
-      "collection_name": "Planet of the Apes — Classics",
-      "movie_count": 5
+      "collection_id": 1733,
+      "collection_name": "The Mummy",
+      "movie_count": 3
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 63043,
-      "collection_name": "Tron",
+      "collection_id": 86055,
+      "collection_name": "Men in Black",
       "movie_count": 3
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 8091,
-      "collection_name": "Alien",
-      "movie_count": 4
+      "collection_id": 17255,
+      "collection_name": "Resident Evil",
+      "movie_count": 6
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 295130,
-      "collection_name": "The Maze Runner",
-      "movie_count": 3
+      "collection_id": 363369,
+      "collection_name": "Pacific Rim",
+      "movie_count": 2
     },
     {
       "catalog_id": "collection-2344",
