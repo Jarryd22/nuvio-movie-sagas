@@ -1,62 +1,62 @@
 {
-  "generated_at": "2027-01-01T06:53:24.601314Z",
-  "rotation_date": "2027-01-01",
+  "generated_at": "2027-01-01T19:51:51.144603Z",
+  "rotation_date": "2027-01-02",
   "rows": [
     {
       "catalog_id": "featured",
       "label": "Featured Saga",
-      "collection_id": 8091,
-      "collection_name": "Alien",
-      "movie_count": 4
-    },
-    {
-      "catalog_id": "space",
-      "label": "Space Saga",
-      "collection_id": 726871,
-      "collection_name": "Dune",
-      "movie_count": 3
-    },
-    {
-      "catalog_id": "dark-scifi",
-      "label": "Dark Sci-Fi",
       "collection_id": 422837,
       "collection_name": "Blade Runner",
       "movie_count": 2
     },
     {
+      "catalog_id": "space",
+      "label": "Space Saga",
+      "collection_id": 10,
+      "collection_name": "Star Wars",
+      "movie_count": 9
+    },
+    {
+      "catalog_id": "dark-scifi",
+      "label": "Dark Sci-Fi",
+      "collection_id": 399,
+      "collection_name": "Predator",
+      "movie_count": 6
+    },
+    {
       "catalog_id": "fantasy",
       "label": "Fantasy Quest",
-      "collection_id": 1241,
-      "collection_name": "Harry Potter",
-      "movie_count": 8
+      "collection_id": 1733,
+      "collection_name": "The Mummy",
+      "movie_count": 3
     },
     {
       "catalog_id": "adventure",
       "label": "Adventure Classic",
-      "collection_id": 2980,
-      "collection_name": "Ghostbusters",
-      "movie_count": 4
+      "collection_id": 8650,
+      "collection_name": "Transformers",
+      "movie_count": 5
     },
     {
       "catalog_id": "action",
       "label": "Action Saga",
-      "collection_id": 173710,
-      "collection_name": "Planet of the Apes — Modern",
-      "movie_count": 4
+      "collection_id": 283579,
+      "collection_name": "Divergent",
+      "movie_count": 3
     },
     {
       "catalog_id": "horror",
       "label": "Horror Franchise",
-      "collection_id": 735,
-      "collection_name": "Blade",
-      "movie_count": 3
+      "collection_id": 2326,
+      "collection_name": "Underworld",
+      "movie_count": 5
     },
     {
       "catalog_id": "rediscover",
       "label": "Rediscover a Saga",
-      "collection_id": 119,
-      "collection_name": "The Lord of the Rings",
-      "movie_count": 3
+      "collection_id": 151,
+      "collection_name": "Star Trek — Original Films",
+      "movie_count": 6
     },
     {
       "catalog_id": "collection-2344",
